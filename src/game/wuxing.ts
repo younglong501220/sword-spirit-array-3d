@@ -72,7 +72,7 @@ const ARRAY_FRAGMENT_SHADER = `
     float ring3 = smoothstep(0.022, 0.0, abs(r - 0.45));
     float ringCore = smoothstep(0.22, 0.0, r);
 
-    // 顛倒五行五角輻射符紋與旋轉陣紋
+    // 逆轉五行五角輻射符紋與旋轉陣紋
     float rotA = theta + uTime * 0.65;
     float rotB = theta - uTime * 0.85;
     float pentagramSpokes = smoothstep(0.06, 0.0, abs(sin(rotA * 2.5))) * smoothstep(0.95, 0.15, r);
@@ -298,7 +298,7 @@ export class WuXingSystem {
   }
 
   /**
-   * 功法一：點擊戰場地面部署「顛倒五行陣」（極座標五色 Shader 圓盤）
+   * 功法一：點擊戰場地面部署「逆轉五行陣」（極座標五色 Shader 圓盤）
    */
   public deployArray(
     targetPos: THREE.Vector3,
@@ -362,7 +362,7 @@ export class WuXingSystem {
   }
 
   /**
-   * 功法三（主動）：釋放「元磁神光震爆」，五色神光橫掃周圍妖獸
+   * 功法三（主動）：釋放「五蘊神光震爆」，五色神光橫掃周圍妖獸
    */
   public triggerMagneticBurst(
     playerPos: THREE.Vector3,
@@ -429,7 +429,7 @@ export class WuXingSystem {
     onBulletDeflected: () => void,
     onPlayerBulletHit: (dmg: number) => void,
   ): void {
-    // 1. 更新 Perlin Noise 元磁神光護罩球體
+    // 1. 更新 Perlin Noise 五蘊神光護罩球體
     const targetFade = this.active ? 1.0 : 0.0;
     this.shieldFade = THREE.MathUtils.damp(this.shieldFade, targetFade, 8, dt);
     this.rippleElapsed += dt;
@@ -444,7 +444,7 @@ export class WuXingSystem {
       this.shieldMesh.visible = false;
     }
 
-    // 2. 更新所有「顛倒五行陣」極座標流轉著色器與困陣減速/傷害
+    // 2. 更新所有「逆轉五行陣」極座標流轉著色器與困陣減速/傷害
     for (const [eid, cd] of this.labelCooldownMap.entries()) {
       if (cd - dt <= 0) this.labelCooldownMap.delete(eid);
       else this.labelCooldownMap.set(eid, cd - dt);
@@ -475,7 +475,7 @@ export class WuXingSystem {
         const dx = enemy.mesh.position.x - arr.center.x;
         const dz = enemy.mesh.position.z - arr.center.z;
         if (dx * dx + dz * dz <= rSq) {
-          // 踏入顛倒五行陣：移動速度強行削減 60%（保留 40%），身體泛起五彩壓制光效
+          // 踏入逆轉五行陣：移動速度強行削減 60%（保留 40%），身體泛起五彩壓制光效
           enemy.slowFactor = Math.min(enemy.slowFactor, 0.4);
           enemy.suppressionTint = 1.0;
 
@@ -508,7 +508,7 @@ export class WuXingSystem {
       this.arrayStability = 0;
     }
 
-    // 3. 遠程妖獸發射方塊子彈 & 元磁神光「60° 磁力軌跡扭曲」演算法
+    // 3. 遠程妖獸發射方塊子彈 & 五蘊神光「60° 磁力軌跡扭曲」演算法
     if (this.active) {
       this.magneticCharge = Math.min(100, this.magneticCharge + dt * 5.5);
       this.rangedFireTimer -= dt;
@@ -545,7 +545,7 @@ export class WuXingSystem {
       const distToShield = Math.hypot(dx, dy, dz);
 
       if (!proj.deflected && this.active && distToShield <= this.shieldRadius + 0.2) {
-        // 【磁力軌跡扭曲演算法】：進入元磁神光罩半徑邊界，速度向量瞬間偏轉 60° 滑開彈走！
+        // 【磁力軌跡扭曲演算法】：進入五蘊神光罩半徑邊界，速度向量瞬間偏轉 60° 滑開彈走！
         proj.deflected = true;
         proj.mesh.material = this.projMatDeflected;
         const deflectSign = Math.random() < 0.5 ? 1 : -1;

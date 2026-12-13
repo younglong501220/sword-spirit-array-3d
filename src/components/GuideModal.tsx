@@ -86,12 +86,12 @@ export function GuideModal({ open, onClose }: GuideModalProps) {
                   </span>
                 </div>
 
-                {/* 1. 青元劍訣（青竹蜂雲劍） */}
+                {/* 1. 青霄劍訣（碧竹流雲劍） */}
                 <div className="rounded-xl border border-[#58fcec]/35 bg-[#58fcec]/[0.04] p-4 space-y-2.5">
                   <div className="flex items-center justify-between gap-2 flex-wrap">
                     <div className="flex items-center gap-2 text-[#58fcec] font-bold text-base">
                       <Swords className="w-4 h-4" />
-                      <span>一、青元劍訣（青竹蜂雲劍陣 · 預設劍修）</span>
+                      <span>一、青霄劍訣（碧竹流雲劍陣 · 預設劍修）</span>
                     </div>
                     <span className="text-xs px-2.5 py-0.5 rounded bg-[#58fcec]/15 text-[#58fcec] font-mono-num">
                       左鍵齊射 · 右鍵/T 時間法則 · 12/36/108把
@@ -101,8 +101,8 @@ export function GuideModal({ open, onClose }: GuideModalProps) {
                     <div className="bg-black/25 rounded-lg p-2.5 border border-white/5 space-y-1">
                       <div className="font-bold text-[#e8f7f5]">技能效果與殺敵表現</div>
                       <p className="text-[#a3c2c0]">
-                        • <strong className="text-white">三環護體劍陣：</strong>可切換 12 / 36 / 108 把飛劍隨韓立走位旋轉，點擊左鍵即朝準心齊射多把飛劍並自動鎖定返航。<br />
-                        • <strong className="text-white">辟邪神雷爆發：</strong>飛劍貫穿敵身時引動 96 道金色神雷電弧與爆裂火星，暴擊時閃現高亮度電光。<br />
+                        • <strong className="text-white">三環護體劍陣：</strong>可切換 12 / 36 / 108 把飛劍隨沈青川走位旋轉，點擊左鍵即朝準心齊射多把飛劍並自動鎖定返航。<br />
+                        • <strong className="text-white">破魔天雷爆發：</strong>飛劍貫穿敵身時引動 96 道金色神雷電弧與爆裂火星，暴擊時閃現高亮度電光。<br />
                         • <strong className="text-white">時間法則（T / 右鍵）：</strong>展開腳底金色時間輪盤，將全場妖魔流速降至 0.5x / 0.2x / 0.05x。
                       </p>
                     </div>
@@ -116,12 +116,12 @@ export function GuideModal({ open, onClose }: GuideModalProps) {
                   </div>
                 </div>
 
-                {/* 2. 玄陰煞魔功 */}
+                {/* 2. 幽冥煞魔功 */}
                 <div className="rounded-xl border border-[#a855f7]/35 bg-[#a855f7]/[0.05] p-4 space-y-2.5">
                   <div className="flex items-center justify-between gap-2 flex-wrap">
                     <div className="flex items-center gap-2 text-[#c084fc] font-bold text-base">
                       <Skull className="w-4 h-4" />
-                      <span>二、玄陰煞魔功（魔道怨魂血祭流）</span>
+                      <span>二、幽冥煞魔功（魔道怨魂血祭流）</span>
                     </div>
                     <span className="text-xs px-2.5 py-0.5 rounded bg-[#a855f7]/15 text-[#e9d5ff] font-mono-num">
                       自動煞氣護體 · 左鍵鬼首 · 右鍵/R 血祭
@@ -131,15 +131,15 @@ export function GuideModal({ open, onClose }: GuideModalProps) {
                     <div className="bg-black/25 rounded-lg p-2.5 border border-white/5 space-y-1">
                       <div className="font-bold text-[#e8f7f5]">技能效果與殺敵表現</div>
                       <p className="text-[#a3c2c0]">
-                        • <strong className="text-white">煞氣護體（400 螺線粒子）：</strong>深紫與漆黑粒子沿對數螺線自韓立腳底高速旋升，自動灼傷貼身妖魔。<br />
-                        • <strong className="text-white">玄陰鬼首（左鍵）：</strong>凝聚雙眼泛綠幽火的 3D 巨型鬼首衝向鼠標點撕咬，撞擊即時爆裂。<br />
+                        • <strong className="text-white">煞氣護體（400 螺線粒子）：</strong>深紫與漆黑粒子沿對數螺線自沈青川腳底高速旋升，自動灼傷貼身妖魔。<br />
+                        • <strong className="text-white">幽冥鬼首（左鍵）：</strong>凝聚雙眼泛綠幽火的 3D 巨型鬼首衝向鼠標點撕咬，撞擊即時爆裂。<br />
                         • <strong className="text-white">魔道血祭（右鍵 / R）：</strong>炸開 200 顆 HSL 變色血霧粒子群，並投影暗紅點光源映照戰場與柵欄。
                       </p>
                     </div>
                     <div className="bg-black/25 rounded-lg p-2.5 border border-[#a855f7]/25 space-y-1">
                       <div className="font-bold text-[#fca5a5]">實戰殺敵策略</div>
                       <p className="text-[#b5cecc]">
-                        • 利用 <strong className="text-white">WASD 羅煙步</strong> 在怪群邊緣繞圈，讓鬼首貫穿直線上成串的 <strong className="text-[#58fcec]">迅猛龍</strong> 與 <strong className="text-[#34d399]">幽毒魔蠍妖</strong>，快速積累怨氣與血祭充能。<br />
+                        • 利用 <strong className="text-white">WASD 流雲步</strong> 在怪群邊緣繞圈，讓鬼首貫穿直線上成串的 <strong className="text-[#58fcec]">迅猛龍</strong> 與 <strong className="text-[#34d399]">幽毒魔蠍妖</strong>，快速積累怨氣與血祭充能。<br />
                         • 血祭充能 ≥ 50% 時爆破半徑擴增至 6.8 格，引怪聚堆後按 <kbd className="px-1 rounded bg-white/10">R</kbd> 一鍵清場並回充能量循環。
                       </p>
                     </div>
@@ -151,7 +151,7 @@ export function GuideModal({ open, onClose }: GuideModalProps) {
                   <div className="flex items-center justify-between gap-2 flex-wrap">
                     <div className="flex items-center gap-2 text-[#ffd84d] font-bold text-base">
                       <Crown className="w-4 h-4" />
-                      <span>三、真靈變身（梵聖真魔 / 驚蟄十二變）</span>
+                      <span>三、真靈變身（金剛明王 / 驚雷十二變）</span>
                     </div>
                     <span className="text-xs px-2.5 py-0.5 rounded bg-[#ffd84d]/15 text-[#fde68a] font-mono-num">
                       1/2/3 換法相 · 4 本命大招 · R 真靈威壓
@@ -161,7 +161,7 @@ export function GuideModal({ open, onClose }: GuideModalProps) {
                     <div className="bg-black/25 rounded-lg p-2.5 border border-white/5 space-y-1">
                       <div className="font-bold text-[#e8f7f5]">技能效果與殺敵表現</div>
                       <p className="text-[#a3c2c0]">
-                        • <strong className="text-white">三尊金色法相（1/2/3）：</strong>背後浮現半透明發光梵聖真魔（三頭六臂）、天鵬或真龍虛影。<br />
+                        • <strong className="text-white">三尊金色法相（1/2/3）：</strong>背後浮現半透明發光金剛明王（三頭六臂）、天鵬或真龍虛影。<br />
                         • <strong className="text-white">真靈威壓（每 2 秒自動 / R）：</strong>向外擴散金色 Billboard 震盪波，以物理衝量將妖魔震飛騰空並落地。<br />
                         • <strong className="text-white">本命大招（4）：</strong>天鵬變齊射 <strong className="text-[#fde68a]">72 道旋轉金色羽刃</strong>；真龍變引發 <strong className="text-[#fde68a]">18 道全場網格地裂與 9 柱升騰金色光柱</strong>。
                       </p>
@@ -176,12 +176,12 @@ export function GuideModal({ open, onClose }: GuideModalProps) {
                   </div>
                 </div>
 
-                {/* 4. 顛倒五行（＋元磁神光） */}
+                {/* 4. 逆轉五行（＋五蘊神光） */}
                 <div className="rounded-xl border border-[#22f3e6]/35 bg-[#22f3e6]/[0.04] p-4 space-y-2.5">
                   <div className="flex items-center justify-between gap-2 flex-wrap">
                     <div className="flex items-center gap-2 text-[#22f3e6] font-bold text-base">
                       <Compass className="w-4 h-4" />
-                      <span>四、顛倒五行 ＋ 元磁神光（極座標大陣與反彈護罩）</span>
+                      <span>四、逆轉五行 ＋ 五蘊神光（極座標大陣與反彈護罩）</span>
                     </div>
                     <span className="text-xs px-2.5 py-0.5 rounded bg-[#22f3e6]/15 text-[#a5f3fc] font-mono-num">
                       左鍵布陣 · 自動60°磁力偏折 · R 神光破
@@ -191,15 +191,15 @@ export function GuideModal({ open, onClose }: GuideModalProps) {
                     <div className="bg-black/25 rounded-lg p-2.5 border border-white/5 space-y-1">
                       <div className="font-bold text-[#e8f7f5]">技能效果與殺敵表現</div>
                       <p className="text-[#a3c2c0]">
-                        • <strong className="text-white">顛倒五行陣（左鍵）：</strong>即時 GPU 極座標繪製五色法陣（最多 2 座並存），敵人踏入移速強降 60%、全身泛五彩壓制流光並跳出「困陣」持續扣血。<br />
-                        • <strong className="text-white">元磁神光護罩（常駐）：</strong>3D Perlin 噪點護罩球體將遠程魔彈軌跡瞬間 <strong className="text-white">偏折 60° 彈飛</strong>，觸發球面 Shader Ripple 與五彩粒子，反彈命中敵人造成暴擊並掉落大陣金幣。
+                        • <strong className="text-white">逆轉五行陣（左鍵）：</strong>即時 GPU 極座標繪製五色法陣（最多 2 座並存），敵人踏入移速強降 60%、全身泛五彩壓制流光並跳出「困陣」持續扣血。<br />
+                        • <strong className="text-white">五蘊神光護罩（常駐）：</strong>3D Perlin 噪點護罩球體將遠程魔彈軌跡瞬間 <strong className="text-white">偏折 60° 彈飛</strong>，觸發球面 Shader Ripple 與五彩粒子，反彈命中敵人造成暴擊並掉落大陣金幣。
                       </p>
                     </div>
                     <div className="bg-black/25 rounded-lg p-2.5 border border-[#22f3e6]/25 space-y-1">
                       <div className="font-bold text-[#a5f3fc]">實戰殺敵策略</div>
                       <p className="text-[#b5cecc]">
-                        • <strong className="text-white">雙陣重疊卡點：</strong>於韓立腳邊與前方必經路徑錯落部署兩座顛倒五行陣，讓高移速的 <strong className="text-[#fbbf24]">陰冥妖狐</strong> 陷入 60% 緩速泥淖。<br />
-                        • 護罩自動偏折彈幕反殺外圍怪物的同時，待大陣困住大量敵人且神光充能 ≥ 40% 時按 <kbd className="px-1 rounded bg-white/10">R</kbd> 施放「元磁神光破」集中震殺收尾。
+                        • <strong className="text-white">雙陣重疊卡點：</strong>於沈青川腳邊與前方必經路徑錯落部署兩座逆轉五行陣，讓高移速的 <strong className="text-[#fbbf24]">陰冥妖狐</strong> 陷入 60% 緩速泥淖。<br />
+                        • 護罩自動偏折彈幕反殺外圍怪物的同時，待大陣困住大量敵人且神光充能 ≥ 40% 時按 <kbd className="px-1 rounded bg-white/10">R</kbd> 施放「五蘊神光破」集中震殺收尾。
                       </p>
                     </div>
                   </div>
@@ -247,13 +247,13 @@ export function GuideModal({ open, onClose }: GuideModalProps) {
                   <div className="bg-black/30 rounded-lg p-2.5 border border-[#f59e0b]/25">
                     <div className="font-bold text-[#fbbf24] mb-1">高敏突襲系（妖狐 / 血翼魔）</div>
                     <p className="text-[#a3c2c0]">
-                      移速極快且易繞側襲擊。建議展開「顛倒五行陣」降速 60%，或以天鵬「72 羽刃」、108 劍陣大範圍攔截。
+                      移速極快且易繞側襲擊。建議展開「逆轉五行陣」降速 60%，或以天鵬「72 羽刃」、108 劍陣大範圍攔截。
                     </p>
                   </div>
                   <div className="bg-black/30 rounded-lg p-2.5 border border-[#10b981]/25">
                     <div className="font-bold text-[#34d399] mb-1">甲殼中堅系（魔蠍妖 / 迅猛龍）</div>
                     <p className="text-[#a3c2c0]">
-                      數量多且魔蠍抗打能力強。適合用玄陰鬼首＋魔道血祭、三連發火彈扇射或真靈威壓擊飛聚怪收割。
+                      數量多且魔蠍抗打能力強。適合用幽冥鬼首＋魔道血祭、三連發火彈扇射或真靈威壓擊飛聚怪收割。
                     </p>
                   </div>
                   <div className="bg-black/30 rounded-lg p-2.5 border border-[#ef4444]/30">
@@ -281,7 +281,7 @@ export function GuideModal({ open, onClose }: GuideModalProps) {
                   <strong className="text-white">真實外觀：</strong>
                   赤褐銀紋皮毛貼圖、直立狐耳與琥珀豎瞳，身後搖曳三條帶紫焰靈光的蓬鬆狐尾。<br />
                   <strong className="text-[#fde68a]">剋制策略：</strong>
-                  血量較輕但全場衝鋒最快，展開「顛倒五行陣」或「天鵬 72 羽刃」可瞬間清剿。
+                  血量較輕但全場衝鋒最快，展開「逆轉五行陣」或「天鵬 72 羽刃」可瞬間清剿。
                 </p>
               </div>
 
@@ -297,7 +297,7 @@ export function GuideModal({ open, onClose }: GuideModalProps) {
                   <strong className="text-white">真實外觀：</strong>
                   墨青亮面分節甲殼與凹凸紋理、六足節肢、雙揮舞鋸齒巨鉗與高舉弧形翡翠毒刺尾鉤。<br />
                   <strong className="text-[#a7f3d0]">剋制策略：</strong>
-                  護甲厚且傷害較高，建議以「玄陰鬼首＋血祭」、「巨石術」或「真靈威壓」擊退破甲。
+                  護甲厚且傷害較高，建議以「幽冥鬼首＋血祭」、「巨石術」或「真靈威壓」擊退破甲。
                 </p>
               </div>
 
@@ -329,7 +329,7 @@ export function GuideModal({ open, onClose }: GuideModalProps) {
                   <strong className="text-white">真實外觀：</strong>
                   紫紋魔軀與紫晶雙瞳，背後展開雙側扇形血色蝙蝠肉翼持續撲翼低空掠飛。<br />
                   <strong className="text-[#e9d5ff]">剋制策略：</strong>
-                  速度快且攻擊距離敏銳，善用「羅煙步」或「御風術」拉開身位並以三連發火彈／108 劍陣點殺。
+                  速度快且攻擊距離敏銳，善用「流雲步」或「御風術」拉開身位並以三連發火彈／108 劍陣點殺。
                 </p>
               </div>
 
@@ -367,12 +367,12 @@ export function GuideModal({ open, onClose }: GuideModalProps) {
                 <h3 className="text-base font-bold text-[#58fcec]">基礎操作與視角控制</h3>
                 <ul className="text-xs space-y-1.5 list-disc pl-4 text-[#b5cecc]">
                   <li>
-                    <strong className="text-white">人物移動（羅煙步）：</strong>
+                    <strong className="text-white">人物移動（流雲步）：</strong>
                     使用 <kbd className="px-1.5 py-0.5 rounded bg-white/10 text-[#58fcec]">W</kbd>{' '}
                     <kbd className="px-1.5 py-0.5 rounded bg-white/10 text-[#58fcec]">A</kbd>{' '}
                     <kbd className="px-1.5 py-0.5 rounded bg-white/10 text-[#58fcec]">S</kbd>{' '}
                     <kbd className="px-1.5 py-0.5 rounded bg-white/10 text-[#58fcec]">D</kbd>{' '}
-                    或方向鍵配合鏡頭視角自由移動；移動及遭到近戰攻擊時會自動施展「羅煙步」，身後留下 3 道青色水墨幾何殘影並向安全方向滑開。
+                    或方向鍵配合鏡頭視角自由移動；移動及遭到近戰攻擊時會自動施展「流雲步」，身後留下 3 道青色水墨幾何殘影並向安全方向滑開。
                   </li>
                   <li>
                     <strong className="text-white">施放法術：</strong>
@@ -384,7 +384,7 @@ export function GuideModal({ open, onClose }: GuideModalProps) {
                   <li>
                     <strong className="text-white">360° 自由鏡頭：</strong>
                     按住 <strong className="text-[#58fcec]">滑鼠右鍵拖曳</strong> 或{' '}
-                    <strong className="text-[#58fcec]">Shift + 左鍵拖曳</strong> 可 360° 旋轉俯瞰視角；滾輪縮放遠近，鏡頭始終跟隨韓立。
+                    <strong className="text-[#58fcec]">Shift + 左鍵拖曳</strong> 可 360° 旋轉俯瞰視角；滾輪縮放遠近，鏡頭始終跟隨沈青川。
                   </li>
                   <li>
                     <strong className="text-white">快捷功能鍵：</strong>
@@ -403,7 +403,7 @@ export function GuideModal({ open, onClose }: GuideModalProps) {
                     每當戰場上的當前妖魔波次被徹底清空，難度等級立即提升 <strong className="text-[#ffd84d]">+1</strong>，四方傳送門的出怪速率加快 <strong className="text-[#ffd84d]">+15%</strong>。
                   </li>
                   <li>
-                    底部陣列可隨時切換 <strong className="text-[#58fcec]">積木韓立 / 劍仙韓立 / 本機 GLB 模型</strong>，並調整暗黑修仙 BGM 音量與音效開關。
+                    底部陣列可隨時切換 <strong className="text-[#58fcec]">積木沈青川 / 劍仙沈青川 / 本機 GLB 模型</strong>，並調整暗黑修仙 BGM 音量與音效開關。
                   </li>
                   <li>
                     左上角內建可收合的即時遙測圖表，顯示過去 60 秒的 <strong className="text-[#58fcec]">FPS 幀率</strong> 與 <strong className="text-[#ffd84d]">擊殺數曲線</strong>。
@@ -417,7 +417,7 @@ export function GuideModal({ open, onClose }: GuideModalProps) {
         {/* 底部確認 */}
         <div className="flex items-center justify-between gap-3 px-6 py-3.5 border-t border-white/10 bg-[#080e14]">
           <span className="text-xs text-[#8ea9a8]">
-            提示：於戰場中隨時可依敵群組合切換五大流派，靈活配合羅煙步拉打伏魔
+            提示：於戰場中隨時可依敵群組合切換五大流派，靈活配合流雲步拉打伏魔
           </span>
           <button
             type="button"

@@ -48,7 +48,7 @@ export class XuanYinSystem {
   private spiralFade = 0;
 
   // =========================================================================
-  // 功法二：玄陰鬼首 (多層黑色方塊巨顱 + 綠色幽火雙眼)
+  // 功法二：幽冥鬼首 (多層黑色方塊巨顱 + 綠色幽火雙眼)
   // =========================================================================
   private ghostHeads: GhostHeadProjectile[] = [];
   private skullMatDark: THREE.MeshStandardMaterial;
@@ -176,7 +176,7 @@ export class XuanYinSystem {
     this.spiralPoints.visible = false;
     this.scene.add(this.spiralPoints);
 
-    // --- 初始化功法二：玄陰鬼首共用材質與幾何 ---
+    // --- 初始化功法二：幽冥鬼首共用材質與幾何 ---
     this.sharedBoxGeo = new THREE.BoxGeometry(1, 1, 1);
     this.skullMatDark = new THREE.MeshStandardMaterial({
       color: 0x0b0b12,
@@ -296,7 +296,7 @@ export class XuanYinSystem {
   }
 
   /**
-   * 建構由多個黑色方塊拼裝的巨大「3D 玄陰鬼首」，雙眼帶有綠色發光幽火
+   * 建構由多個黑色方塊拼裝的巨大「3D 幽冥鬼首」，雙眼帶有綠色發光幽火
    */
   private createGhostHeadMesh(): {
     group: THREE.Group;
@@ -378,7 +378,7 @@ export class XuanYinSystem {
   }
 
   /**
-   * 功法二：於韓立前方凝聚 3D 玄陰鬼首衝向目標點
+   * 功法二：於沈青川前方凝聚 3D 幽冥鬼首衝向目標點
    */
   public spawnGhostHead(targetPoint: THREE.Vector3, playerPos?: THREE.Vector3): void {
     const px = playerPos ? playerPos.x : 0;
@@ -537,7 +537,7 @@ export class XuanYinSystem {
       this.spiralPoints.visible = false;
     }
 
-    // 2. 更新功法二：玄陰鬼首飛行與撕咬衝擊
+    // 2. 更新功法二：幽冥鬼首飛行與撕咬衝擊
     for (let i = this.ghostHeads.length - 1; i >= 0; i--) {
       const gh = this.ghostHeads[i];
       gh.age += dt;

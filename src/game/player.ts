@@ -16,50 +16,50 @@ interface CharacterModelUserData {
 
 /**
  * 方案 1：【純代碼精緻像素積木風（不外接模型）】
- * 呈現《凡人修仙傳》韓立特徵：
- * - 膚色臉部、黑褐色長髮、頭頂「黃色束髮帶」
+ * 呈現《》沈青川特徵：
+ * - 膚色臉部、黑褐色長髮、頭頂「銀白束髮帶」
  * - 玄青色與深綠色交錯修仙長袍與寬袖
- * - 右腰側懸掛「翠綠色掌天瓶」
+ * - 右腰側懸掛「白玉靈葫」
  */
 export function createPlayer(): THREE.Group {
   const group = new THREE.Group();
-  group.name = 'HanLi_Voxel';
+  group.name = 'Hero_Voxel';
 
   const matSkin = new THREE.MeshStandardMaterial({ color: 0xf0c29c, roughness: 0.68 });
   const matHair = new THREE.MeshStandardMaterial({ color: 0x241812, roughness: 0.85 });
   const matBand = new THREE.MeshStandardMaterial({
-    color: 0xf5c518,
-    emissive: 0x4a3800,
+    color: 0xdfe6ee,
+    emissive: 0x2a3340,
     emissiveIntensity: 0.25,
     roughness: 0.35,
     metalness: 0.2,
   });
   const matEye = new THREE.MeshStandardMaterial({ color: 0x111111, roughness: 0.3 });
   const matRobeDark = new THREE.MeshStandardMaterial({
-    color: 0x112d30,
-    emissive: 0x06201a,
+    color: 0x1b2140,
+    emissive: 0x0b0f24,
     emissiveIntensity: 0.25,
     roughness: 0.72,
     metalness: 0.1,
   });
   const matRobeGreen = new THREE.MeshStandardMaterial({
-    color: 0x1c5942,
-    emissive: 0x0a3822,
+    color: 0x2e3f7a,
+    emissive: 0x141d44,
     emissiveIntensity: 0.3,
     roughness: 0.68,
     metalness: 0.1,
   });
   const matTrimCyan = new THREE.MeshStandardMaterial({
-    color: 0x2e8577,
-    emissive: 0x0e3b35,
+    color: 0x8f9fc9,
+    emissive: 0x2a3560,
     emissiveIntensity: 0.25,
     roughness: 0.45,
     metalness: 0.2,
   });
   const matBoots = new THREE.MeshStandardMaterial({ color: 0x15181c, roughness: 0.85 });
   const matBottle = new THREE.MeshStandardMaterial({
-    color: 0x10e068,
-    emissive: 0x086b32,
+    color: 0xeef6ee,
+    emissive: 0x5fa8b8,
     emissiveIntensity: 0.75,
     roughness: 0.18,
     metalness: 0.3,
@@ -131,12 +131,12 @@ export function createPlayer(): THREE.Group {
   addBox(0.14, 0.14, 0.14, matSkin, 0.02, -0.6, 0.02, 0, 0, 0, rightArmPivot);
   group.add(rightArmPivot);
 
-  // 4. 右腰前側「翠綠色掌天瓶」
+  // 4. 右腰前側「白玉靈葫」
   addBox(0.14, 0.24, 0.14, matBottle, 0.37, 0.75, 0.13);
   addBox(0.07, 0.08, 0.07, matBottle, 0.37, 0.9, 0.13);
   addBox(0.05, 0.09, 0.05, matBand, 0.37, 0.86, 0.13);
 
-  // 5. 頭部、膚色臉部、黑褐色長髮與「黃色束髮帶」
+  // 5. 頭部、膚色臉部、黑褐色長髮與「銀白束髮帶」
   addBox(0.18, 0.12, 0.18, matSkin, 0, 1.52, 0);
   addBox(0.46, 0.44, 0.44, matSkin, 0, 1.78, 0);
   addBox(0.06, 0.06, 0.03, matEye, -0.11, 1.79, 0.22);
@@ -171,46 +171,46 @@ export function createPlayer(): THREE.Group {
 }
 
 /**
- * 方案 2 內建擬真劍仙型態：【LatheGeometry / TubeGeometry 程序化道袍韓立】
+ * 方案 2 內建擬真劍仙型態：【LatheGeometry / TubeGeometry 程序化道袍沈青川】
  * 免外部檔案即可流暢渲染，同時保留自訂 .glb 上傳取代能力
  */
-export function createSculptedHanLi(): THREE.Group {
+export function createSculptedHero(): THREE.Group {
   const group = new THREE.Group();
-  group.name = 'HanLi_Sculpted';
+  group.name = 'Hero_Sculpted';
 
   const matSkin = new THREE.MeshStandardMaterial({ color: 0xefc099, roughness: 0.65 });
   const matHair = new THREE.MeshStandardMaterial({ color: 0x1e140e, roughness: 0.85 });
   const matBand = new THREE.MeshStandardMaterial({
-    color: 0xffd12e,
-    emissive: 0x4a3500,
+    color: 0xe6ecf3,
+    emissive: 0x2a3340,
     emissiveIntensity: 0.3,
     roughness: 0.28,
     metalness: 0.65,
   });
   const matRobeOuter = new THREE.MeshStandardMaterial({
-    color: 0x102f33,
-    emissive: 0x051c17,
+    color: 0x1b2140,
+    emissive: 0x0b0f24,
     emissiveIntensity: 0.25,
     roughness: 0.72,
     metalness: 0.12,
   });
   const matRobeInner = new THREE.MeshStandardMaterial({
-    color: 0x1e6046,
-    emissive: 0x093521,
+    color: 0x2e3f7a,
+    emissive: 0x141d44,
     emissiveIntensity: 0.3,
     roughness: 0.58,
     metalness: 0.15,
   });
   const matSash = new THREE.MeshStandardMaterial({
-    color: 0x359688,
-    emissive: 0x10453f,
+    color: 0x8f9fc9,
+    emissive: 0x2a3560,
     emissiveIntensity: 0.28,
     roughness: 0.35,
     metalness: 0.35,
   });
   const matBottle = new THREE.MeshStandardMaterial({
-    color: 0x14ea6e,
-    emissive: 0x0a7a38,
+    color: 0xf2f8f2,
+    emissive: 0x5fa8b8,
     emissiveIntensity: 0.85,
     roughness: 0.15,
     metalness: 0.35,
@@ -267,7 +267,7 @@ export function createSculptedHanLi(): THREE.Group {
   buckleMesh.scale.set(1.1, 1.1, 0.45);
   group.add(buckleMesh);
 
-  // 翠綠掌天瓶（LatheGeometry 葫蘆/小綠瓶輪廓）
+  // 白玉靈葫（LatheGeometry 葫蘆/玉葫輪廓）
   const bottlePts = [
     new THREE.Vector2(0.0, 0.0),
     new THREE.Vector2(0.06, 0.01),
@@ -367,7 +367,7 @@ export function createSculptedHanLi(): THREE.Group {
 }
 
 /**
- * 方案 2 進階：從使用者本機選取的 .glb ArrayBuffer 即時載入並標準化韓立模型 (零 404)
+ * 方案 2 進階：從使用者本機選取的 .glb ArrayBuffer 即時載入並標準化沈青川模型 (零 404)
  */
 export function createPlayerFromGLBBuffer(buffer: ArrayBuffer): Promise<THREE.Group> {
   return new Promise((resolve, reject) => {
@@ -377,7 +377,7 @@ export function createPlayerFromGLBBuffer(buffer: ArrayBuffer): Promise<THREE.Gr
       '',
       (gltf) => {
         const playerGroup = new THREE.Group();
-        playerGroup.name = 'HanLi_CustomGLB';
+        playerGroup.name = 'Hero_CustomGLB';
         const model = gltf.scene;
 
         model.updateMatrixWorld(true);
@@ -456,7 +456,7 @@ interface GhostTrailItem {
   active: boolean;
 }
 
-export class HanLiPlayer {
+export class HeroPlayer {
   private scene: THREE.Scene;
   public hp: number = GameConfig.player.maxHp;
   public maxHp: number = GameConfig.player.maxHp;
@@ -560,7 +560,7 @@ export class HanLiPlayer {
     const bunGeo = new THREE.BoxGeometry(0.18, 0.2, 0.18);
     this.ghostGeos.push(skirtGeo, torsoGeo, sleeveGeo, headGeo, bunGeo);
 
-    // 池化 8 個「羅煙步」青色水墨幾何殘影（每次觸發於軌跡後方留下 3 個持續 0.3 秒的殘影）
+    // 池化 8 個「流雲步」青色水墨幾何殘影（每次觸發於軌跡後方留下 3 個持續 0.3 秒的殘影）
     for (let i = 0; i < 8; i++) {
       const mat = new THREE.MeshBasicMaterial({
         color: 0x3ef7df,
@@ -613,7 +613,7 @@ export class HanLiPlayer {
   }
 
   /**
-   * 羅煙步：移動或遭近戰攻擊時自動施展，身法飄逸滑開並於軌跡後方留下 3 個持續 0.3 秒的青色水墨殘影
+   * 流雲步：移動或遭近戰攻擊時自動施展，身法飄逸滑開並於軌跡後方留下 3 個持續 0.3 秒的青色水墨殘影
    */
   public triggerLuoYanStep(awayFromPos?: THREE.Vector3): void {
     const dir = new THREE.Vector3();
@@ -666,7 +666,7 @@ export class HanLiPlayer {
 
   public setAppearance(mode: 'voxel' | 'sculpted'): void {
     this.styleMode = mode;
-    this.replaceCharacterModel(mode === 'sculpted' ? createSculptedHanLi() : createPlayer());
+    this.replaceCharacterModel(mode === 'sculpted' ? createSculptedHero() : createPlayer());
   }
 
   public async setCustomGLBBuffer(buffer: ArrayBuffer): Promise<void> {
@@ -747,7 +747,7 @@ export class HanLiPlayer {
           mat.emissiveIntensity = 0.4 + this.hitFlash * 1.4;
         }
       } else {
-        const emissiveHex = timeLawActive ? 0x3b2f08 : 0x0a3822;
+        const emissiveHex = timeLawActive ? 0x3b2f08 : 0x141d44;
         const emissivePower = 0.28 + this.castPulse * 0.65;
         for (const mat of flashMats) {
           mat.emissive.setHex(emissiveHex);
@@ -760,7 +760,7 @@ export class HanLiPlayer {
       this.castPulse = Math.max(0, this.castPulse - dt * 2.8);
     }
 
-    // 羅煙步滑步與排程 3 連青色水墨殘影
+    // 流雲步滑步與排程 3 連青色水墨殘影
     if (this.dashVel.lengthSq() > 0.04) {
       const limit = GameConfig.arena.halfSize - 1.2;
       this.group.position.x = THREE.MathUtils.clamp(

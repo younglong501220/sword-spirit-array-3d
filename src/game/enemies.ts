@@ -1701,7 +1701,7 @@ export class EnemyManager {
         }
       }
 
-      // 重置本幀減速狀態（下一幀若仍在顛倒五行陣內會再被覆寫為 0.4）
+      // 重置本幀減速狀態（下一幀若仍在逆轉五行陣內會再被覆寫為 0.4）
       enemy.slowFactor = 1.0;
 
       enemy.mesh.updateMatrixWorld(true);

@@ -303,10 +303,10 @@ export default function App() {
   const isElemental = hud.spellMode === 'elemental';
   const formLabel =
     hud.transformForm === 'fansheng'
-      ? '梵聖真魔（三頭六臂）'
+      ? '金剛明王（三頭六臂）'
       : hud.transformForm === 'tianpeng'
-        ? '驚蟄變：天鵬'
-        : '驚蟄變：真龍';
+        ? '驚雷變：天鵬'
+        : '驚雷變：真龍';
 
   return (
     <div className="relative w-full h-full overflow-hidden bg-[#06090e] text-[#e8f7f5]">
@@ -327,7 +327,7 @@ export default function App() {
         }}
       />
 
-      {/* 玄陰煞魔功邊緣暗紫魔氣光暈 */}
+      {/* 幽冥煞魔功邊緣暗紫魔氣光暈 */}
       <div
         className="fixed inset-0 pointer-events-none z-10 transition-opacity duration-300"
         style={{
@@ -347,7 +347,7 @@ export default function App() {
         }}
       />
 
-      {/* 顛倒五行+元磁神光邊緣五彩幻暈 */}
+      {/* 逆轉五行+五蘊神光邊緣五彩幻暈 */}
       <div
         className="fixed inset-0 pointer-events-none z-10 transition-opacity duration-300"
         style={{
@@ -428,7 +428,7 @@ export default function App() {
           </div>
         </div>
 
-        {/* 中卡：韓立生命值（＋血祭充能 / 真靈威壓 / 神光充能與陣法穩定度） */}
+        {/* 中卡：沈青川生命值（＋血祭充能 / 真靈威壓 / 神光充能與陣法穩定度） */}
         <div
           className={`flex-[1.65] bg-[#0a1016]/90 rounded-xl px-4 py-2.5 shadow-[0_8px_28px_rgba(0,0,0,0.48)] flex flex-col justify-center gap-1.5 border ${
             isXuanYin
@@ -441,7 +441,7 @@ export default function App() {
           }`}
         >
           <div className="flex items-baseline justify-between gap-2 text-xs tracking-wider text-[#8ea9a8]">
-            <span>韓立生命值</span>
+            <span>沈青川生命值</span>
             <span
               className={`font-mono-num text-sm font-bold whitespace-nowrap ${
                 isLowHp ? 'text-[#ff6b7a]' : 'text-[#a7f3d0]'
@@ -591,9 +591,9 @@ export default function App() {
         <div className="interactive-ui fixed top-[104px] left-1/2 -translate-x-1/2 z-20 flex flex-wrap items-center justify-center gap-2 px-3 py-1.5 bg-[#0a1016]/92 border border-[#ffd84d]/40 rounded-xl shadow-[0_10px_30px_rgba(0,0,0,0.65)]">
           {(
             [
-              { id: 'fansheng', label: '施展：梵聖真魔（三頭六臂）' },
-              { id: 'tianpeng', label: '驚蟄變：天鵬' },
-              { id: 'zhenlong', label: '驚蟄變：真龍' },
+              { id: 'fansheng', label: '施展：金剛明王（三頭六臂）' },
+              { id: 'tianpeng', label: '驚雷變：天鵬' },
+              { id: 'zhenlong', label: '驚雷變：真龍' },
             ] as const
           ).map((btn) => {
             const active = hud.transformForm === btn.id;
@@ -770,7 +770,7 @@ export default function App() {
 
         <div className="interactive-ui w-full bg-[#0a1016]/92 border border-[#58fcec]/30 rounded-xl px-4 py-2.5 shadow-[0_12px_36px_rgba(0,0,0,0.68)] flex flex-col gap-2">
           <div className="flex flex-wrap items-center justify-between gap-2.5">
-            {/* 法術五選一（互斥，預設青竹蜂雲劍） */}
+            {/* 法術五選一（互斥，預設碧竹流雲劍） */}
             <div className="flex items-center gap-2">
               <span className="text-xs text-[#8ea9a8] whitespace-nowrap">法術</span>
               <div className="flex flex-wrap items-center gap-1 p-1 bg-white/5 border border-white/10 rounded-lg">
@@ -784,7 +784,7 @@ export default function App() {
                   }`}
                 >
                   <Swords className="w-3.5 h-3.5" />
-                  <span>青竹蜂雲劍</span>
+                  <span>碧竹流雲劍</span>
                 </button>
                 <button
                   type="button"
@@ -796,7 +796,7 @@ export default function App() {
                   }`}
                 >
                   <Skull className="w-3.5 h-3.5" />
-                  <span>玄陰煞魔功</span>
+                  <span>幽冥煞魔功</span>
                 </button>
                 <button
                   type="button"
@@ -820,7 +820,7 @@ export default function App() {
                   }`}
                 >
                   <Compass className="w-3.5 h-3.5" />
-                  <span>顛倒五行</span>
+                  <span>逆轉五行</span>
                 </button>
                 <button
                   type="button"
@@ -888,7 +888,7 @@ export default function App() {
                 <button
                   type="button"
                   onClick={handleTriggerZhenLingPulse}
-                  title="以韓立為中心立即釋放金色真靈威壓震盪波，震飛萬妖 (快捷鍵 R 或輕點右鍵)"
+                  title="以沈青川為中心立即釋放金色真靈威壓震盪波，震飛萬妖 (快捷鍵 R 或輕點右鍵)"
                   className="flex items-center gap-1.5 h-8 px-3 rounded-lg text-xs font-extrabold cursor-pointer whitespace-nowrap shrink-0 bg-gradient-to-r from-[#ffd84d] to-[#f59e0b] text-[#1c1000] border border-[#fde68a]/60 transition-all"
                 >
                   <Zap className="w-3.5 h-3.5" />
@@ -900,11 +900,11 @@ export default function App() {
                 <button
                   type="button"
                   onClick={handleCastMagneticBurst}
-                  title="引爆元磁神光護罩震飛四周妖獸 (快捷鍵 R 或輕點右鍵)"
+                  title="引爆五蘊神光護罩震飛四周妖獸 (快捷鍵 R 或輕點右鍵)"
                   className="flex items-center gap-1.5 h-8 px-3 rounded-lg text-xs font-extrabold cursor-pointer whitespace-nowrap shrink-0 bg-gradient-to-r from-[#22f3e6] to-[#3b82f6] text-[#041715] border border-[#a5f3fc]/60 transition-all"
                 >
                   <Sparkles className="w-3.5 h-3.5" />
-                  <span>元磁神光破 ({hud.magneticCharge}%)</span>
+                  <span>五蘊神光破 ({hud.magneticCharge}%)</span>
                 </button>
               </div>
             ) : (
@@ -917,11 +917,11 @@ export default function App() {
               </div>
             )}
 
-            {/* 韓立時間法則 */}
+            {/* 沈青川時間法則 */}
             <div className="flex items-center gap-2">
               <span
                 className="text-xs text-[#ffd84d] flex items-center gap-1 whitespace-nowrap"
-                title="韓立時間法則 (快捷鍵 T)"
+                title="沈青川時間法則 (快捷鍵 T)"
               >
                 <Clock className="w-3.5 h-3.5" />
                 <span>時間法則</span>
@@ -954,37 +954,37 @@ export default function App() {
               </div>
             </div>
 
-            {/* 韓立外觀切換 */}
+            {/* 沈青川外觀切換 */}
             <div className="flex items-center gap-2">
               <div className="flex items-center gap-1 p-1 bg-white/5 border border-white/10 rounded-lg">
                 <button
                   type="button"
                   onClick={() => handleAppearance('voxel')}
-                  title="方案1：純代碼積木風韓立（掌天瓶＋黃髮帶＋玄青長袍）"
+                  title="方案1：純代碼積木風沈青川（玉靈葫＋銀髮帶＋靛藍長袍）"
                   className={`px-2 py-1 text-xs font-bold rounded-md cursor-pointer whitespace-nowrap shrink-0 transition-colors ${
                     playerStyle === 'voxel'
                       ? 'bg-gradient-to-r from-[#58fcec] to-[#1fb8a6] text-[#041715]'
                       : 'text-[#cde5e3] hover:bg-white/10'
                   }`}
                 >
-                  積木韓立
+                  積木沈青川
                 </button>
                 <button
                   type="button"
                   onClick={() => handleAppearance('sculpted')}
-                  title="方案2：純代碼劍仙長袍韓立"
+                  title="方案2：純代碼劍仙長袍沈青川"
                   className={`px-2 py-1 text-xs font-bold rounded-md cursor-pointer whitespace-nowrap shrink-0 transition-colors ${
                     playerStyle === 'sculpted'
                       ? 'bg-gradient-to-r from-[#58fcec] to-[#1fb8a6] text-[#041715]'
                       : 'text-[#cde5e3] hover:bg-white/10'
                   }`}
                 >
-                  劍仙韓立
+                  劍仙沈青川
                 </button>
                 <button
                   type="button"
                   onClick={() => fileInputRef.current?.click()}
-                  title="選取本機 .glb 模型替換韓立外型"
+                  title="選取本機 .glb 模型替換沈青川外型"
                   className={`flex items-center gap-1 px-2 py-1 text-xs font-bold rounded-md cursor-pointer whitespace-nowrap shrink-0 transition-colors ${
                     playerStyle === 'custom_glb'
                       ? 'bg-gradient-to-r from-[#ffd84d] to-[#f39c12] text-[#1c1000]'
@@ -1148,14 +1148,14 @@ export default function App() {
             </div>
             <div className="text-[#a3c2c0]">
               {isXuanYin
-                ? 'WASD 羅煙步移動 · 左鍵玄陰鬼首 · 右鍵輕點/R 魔道血祭 · 右鍵拖曳 360°旋轉 · T 時間法則'
+                ? 'WASD 流雲步移動 · 左鍵幽冥鬼首 · 右鍵輕點/R 魔道血祭 · 右鍵拖曳 360°旋轉 · T 時間法則'
                 : isZhenLing
-                  ? 'WASD 羅煙步 · 每2秒金色震盪波 · 1/2/3 切換法相 · 4 本命大招(72羽刃/地裂金柱) · R 主動震壓'
+                  ? 'WASD 流雲步 · 每2秒金色震盪波 · 1/2/3 切換法相 · 4 本命大招(72羽刃/地裂金柱) · R 主動震壓'
                   : isWuXing
-                    ? 'WASD 羅煙步 · 左鍵部署顛倒五行陣(緩速60%) · 元磁神光罩自動60°偏折彈幕 · R 神光破'
+                    ? 'WASD 流雲步 · 左鍵部署逆轉五行陣(緩速60%) · 五蘊神光罩自動60°偏折彈幕 · R 神光破'
                     : isElemental
                       ? 'WASD 移動 · 左鍵/1 火彈術(20殺三連發) · 2 定神符 · 3 御風術(+100%移速) · 4/R 巨石術(震動)'
-                      : 'WASD 羅煙步移動 · 左鍵發射飛劍 · 右鍵拖曳/Shift+左鍵 360°旋轉 · 滾輪縮放 · T 時間法則'}
+                      : 'WASD 流雲步移動 · 左鍵發射飛劍 · 右鍵拖曳/Shift+左鍵 360°旋轉 · 滾輪縮放 · T 時間法則'}
             </div>
           </div>
         </div>
@@ -1262,7 +1262,7 @@ export default function App() {
               陣破靈竭
             </div>
             <h2 className="font-display-serif text-[28px] font-bold text-[#e8f7f5] mb-5">
-              韓立重傷遁走
+              沈青川重傷遁走
             </h2>
             <div className="font-mono-num grid grid-cols-2 gap-3 mb-6">
               <div className="col-span-2 bg-white/5 border border-white/10 rounded-xl p-3.5">

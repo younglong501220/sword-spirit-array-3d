@@ -7,7 +7,7 @@ import { type ElementalHitResult, ElementalSystem } from './elemental';
 import { type DinosaurType, EnemyManager } from './enemies';
 import { LightningArcSystem } from './lightning';
 import { BillboardParticleSystem } from './particles';
-import { HanLiPlayer } from './player';
+import { HeroPlayer } from './player';
 import { SceneManager } from './scene';
 import { SwordFormation } from './swords';
 import { type WuXingHitResult, WuXingSystem } from './wuxing';
@@ -66,7 +66,7 @@ export class GameEngine {
   private particles: BillboardParticleSystem;
   private lightning: LightningArcSystem;
   private damageText: DamageTextSystem;
-  public player: HanLiPlayer;
+  public player: HeroPlayer;
   private swordFormation: SwordFormation;
   private xuanYin: XuanYinSystem;
   private zhenLing: ZhenLingSystem;
@@ -120,7 +120,7 @@ export class GameEngine {
     this.particles = new BillboardParticleSystem(this.sceneMgr.scene, this.sceneMgr.pixelRatio);
     this.lightning = new LightningArcSystem(this.sceneMgr.scene, 96);
     this.damageText = new DamageTextSystem(this.sceneMgr.scene);
-    this.player = new HanLiPlayer(this.sceneMgr.scene);
+    this.player = new HeroPlayer(this.sceneMgr.scene);
     this.swordFormation = new SwordFormation(this.sceneMgr.scene, this.particles, this.lightning);
     this.xuanYin = new XuanYinSystem(
       this.sceneMgr.scene,
@@ -683,7 +683,7 @@ export class GameEngine {
     this.noDamageSeconds = 0;
     this.player.takeDamage(damage);
     if (attackerPos) {
-      // 遭到近戰攻擊時自動施展「羅煙步」，身法飄退並留下 3 個青色水墨殘影
+      // 遭到近戰攻擊時自動施展「流雲步」，身法飄退並留下 3 個青色水墨殘影
       this.player.triggerLuoYanStep(attackerPos);
     }
     this.sound.playPlayerHit();
@@ -797,7 +797,7 @@ export class GameEngine {
           kills: this.kills,
           noDamageSeconds: this.noDamageSeconds,
         });
-        // 韓立移動輸入（WASD / 方向鍵，自動配合鏡頭朝向並觸發羅煙步青色殘影）
+        // 沈青川移動輸入（WASD / 方向鍵，自動配合鏡頭朝向並觸發流雲步青色殘影）
         let inForward = 0;
         let inRight = 0;
         if (this.pressedKeys.has('KeyW') || this.pressedKeys.has('ArrowUp')) inForward += 1;

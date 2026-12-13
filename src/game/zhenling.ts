@@ -313,7 +313,7 @@ export class ZhenLingSystem {
   }
 
   /**
-   * 法相一：梵聖真魔（三頭六臂巨型半透明金黃法相虛影）
+   * 法相一：金剛明王（三頭六臂巨型半透明金黃法相虛影）
    */
   private buildFanShengDemon(): THREE.Group {
     const group = new THREE.Group();
@@ -407,7 +407,7 @@ export class ZhenLingSystem {
   }
 
   /**
-   * 法相二：驚蟄變・天鵬（巨型金色幾何大鵬展翅虛影）
+   * 法相二：驚雷變・天鵬（巨型金色幾何大鵬展翅虛影）
    */
   private buildTianPengRoc(): THREE.Group {
     const group = new THREE.Group();
@@ -488,7 +488,7 @@ export class ZhenLingSystem {
   }
 
   /**
-   * 法相三：驚蟄變・真龍（盤繞游弋金色真龍虛影）
+   * 法相三：驚雷變・真龍（盤繞游弋金色真龍虛影）
    */
   private buildZhenLongDragon(): THREE.Group {
     const group = new THREE.Group();
@@ -613,7 +613,7 @@ export class ZhenLingSystem {
    * 鍵盤 4：釋放『真靈本命大招』
    * - 天鵬變：向四面八方射出 72 道高速旋轉的金色幾何羽刃
    * - 真龍變：引發全螢幕網格地裂、噴發立體金色光柱粒子
-   * - 梵聖真魔：六臂金色法輪爆碎鎮壓
+   * - 金剛明王：六臂金色法輪爆碎鎮壓
    */
   public castUltimate(
     playerPos: THREE.Vector3,
@@ -754,7 +754,7 @@ export class ZhenLingSystem {
       return true;
     }
 
-    // 梵聖真魔：雙倍威壓金色震盪波
+    // 金剛明王：雙倍威壓金色震盪波
     this.emitShockwave(playerPos);
     this.particles.emitGoldenPressureSparks(playerPos, 32);
     return true;
@@ -773,7 +773,7 @@ export class ZhenLingSystem {
       this.ultimateCooldown = Math.max(0, this.ultimateCooldown - dt);
     }
 
-    // 1. 更新真靈法相虛影漂浮與姿態動畫（跟隨韓立位置）
+    // 1. 更新真靈法相虛影漂浮與姿態動畫（跟隨沈青川位置）
     if (this.active) {
       this.avatarRoot.visible = true;
       this.avatarRoot.position.copy(playerPos);

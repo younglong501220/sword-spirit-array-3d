@@ -8,8 +8,8 @@ export const ACHIEVEMENT_DEFINITIONS: AchievementDef[] = [
   { id: 'score_500', title: '初試鋒芒', description: '單局伏魔積分達到 500 分' },
   { id: 'no_damage_30s', title: '不動明王', description: '連續 30 秒未受任何傷害' },
   { id: 'kills_100', title: '百妖斬', description: '單局擊殺 100 隻妖獸' },
-  { id: 'time_law_cast', title: '歲月真言', description: '施展韓立「時間法則」操控妖獸流速' },
-  { id: 'full_array_108', title: '萬劍歸宗', description: '展開 108 把滿配青竹蜂雲劍陣' },
+  { id: 'time_law_cast', title: '歲月真言', description: '施展沈青川「時間法則」操控妖獸流速' },
+  { id: 'full_array_108', title: '萬劍歸宗', description: '展開 108 把滿配碧竹流雲劍陣' },
 ];
 
 const STORAGE_KEY = 'jianjue_achievements_v1';
